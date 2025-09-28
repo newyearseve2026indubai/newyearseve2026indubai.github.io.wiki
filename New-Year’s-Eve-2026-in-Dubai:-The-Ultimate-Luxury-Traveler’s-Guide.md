@@ -1991,7 +1991,7 @@ inspire.<o:p></o:p></span></p>
 line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif;
 mso-fareast-font-family:"Times New Roman";mso-ansi-language:EN-ID;mso-fareast-language:
 EN-ID'>Hard CTA: *Make this New Year’s Eve your most unforgettable yet. Start
-planning now at [Dubai2026.com](https://<o:p></o:p></span></p>
+planning now at [NYE 2026 in DUBBAI GUIDE](https://nye2026guide.com/new-years-eve-2026-in-dubai-uae/)  </span></p>
 
 <p class=MsoNormal><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
 
